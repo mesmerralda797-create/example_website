@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDS Tally Stream</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-top: 50px;
+            text-align: center;
+        }
+        .data-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #0070f3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Water Quality Monitor</h1>
+        <p>Current TDS Level:</p>
+        <div class="data-value" id="tds-display">-- ppm</div>
+        <p><small>Status: Active</small></p>
+    </div>
+
+    <script>
+        // This script is where your "5s fetch" logic would go
+        console.log("Dashboard loaded and ready.");
+    </script>
+</body>
+</html>
